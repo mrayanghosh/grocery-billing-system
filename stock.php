@@ -34,7 +34,7 @@ if (isset($_POST["save"])) {
 
 $editData = null;
 if (isset($_GET["edit"])) {
-    $id = $_GET["edit"];
+    $id = (int) $_GET["edit"];
     $result = mysqli_query($conn, "SELECT * FROM products WHERE id=$id");
     $editData = mysqli_fetch_assoc($result);
 }
